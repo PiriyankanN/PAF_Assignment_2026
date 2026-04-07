@@ -12,4 +12,3 @@ This project is developed for the IT3030 - Programming Applications and Framewor
 - Piriyankan
 - Nitharshika
 - Ashwini
-- Mubin
